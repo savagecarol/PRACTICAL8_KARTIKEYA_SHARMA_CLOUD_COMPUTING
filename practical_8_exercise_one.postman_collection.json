@@ -1,0 +1,216 @@
+{
+	"info": {
+		"_postman_id": "ceaf6e74-39f8-47b4-b875-a27303f0a857",
+		"name": "practical_8_exercise_one",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "23464644",
+		"_collection_link": "https://orange-firefly-205513.postman.co/workspace/My-Workspace~f0c9fe8b-2a1e-433d-8c2f-fec13cc72edf/collection/23464644-ceaf6e74-39f8-47b4-b875-a27303f0a857?action=share&source=collection_link&creator=23464644"
+	},
+	"item": [
+		{
+			"name": "ADD USER",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"studentid\" : \"3\",\n    \"firstname\" : \"Ndsfeera\",\n    \"lastname\" :  \"dsddffs\",\n    \"email\"  : \"kartike1dfya.sharma.ucdconnect.ie\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:5002/users/add",
+					"host": [
+						"localhost"
+					],
+					"port": "5002",
+					"path": [
+						"users",
+						"add"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET ALL USER",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:5002/users/all",
+					"host": [
+						"localhost"
+					],
+					"port": "5002",
+					"path": [
+						"users",
+						"all"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET USER",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:5002/users/1",
+					"host": [
+						"localhost"
+					],
+					"port": "5002",
+					"path": [
+						"users",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE USER",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "ADD BOOK",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"book_id\" : \"12\",\n    \"title\" : \"this\",\n    \"author\" : \"heelo\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:5006/books/add",
+					"host": [
+						"localhost"
+					],
+					"port": "5006",
+					"path": [
+						"books",
+						"add"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET ALL BOOKS",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:5006/books/all",
+					"host": [
+						"localhost"
+					],
+					"port": "5006",
+					"path": [
+						"books",
+						"all"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET BOOK",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"title\" : \"dsfdsf\",\"author\" : \"sdfsd\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:5006/books/1",
+					"host": [
+						"localhost"
+					],
+					"port": "5006",
+					"path": [
+						"books",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE BOOK",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "USER BORROW BOOK",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"student_id\" : \"1\",\n    \"book_id\" : \"1\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:5002/users/borrow",
+					"host": [
+						"localhost"
+					],
+					"port": "5002",
+					"path": [
+						"users",
+						"borrow"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CHECK BORROW BOOKS",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:5004/borrow/student/1",
+					"host": [
+						"localhost"
+					],
+					"port": "5004",
+					"path": [
+						"borrow",
+						"student",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

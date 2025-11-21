@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: borrowservice
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: borrowservice
+  template:
+    metadata:
+      labels:
+        app: borrowservice
+    spec:
+      containers:
+        - name: borrowservice
+          image: borrowservice
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 5004
+          env:
+            - name: POSTGRES_DB
+              value: librarydb
+            - name: POSTGRES_HOST
+              value: postgres
+            - name: POSTGRES_PASSWORD
+              value: admin123
+            - name: POSTGRES_PORT
+              value: "5432"
+            - name: POSTGRES_USER
+              value: admin
+            - name: RABBITMQ_HOST
+              value: rabbitmq
+            - name: RABBITMQ_PASS
+              value: guest
+            - name: RABBITMQ_PORT
+              value: "5672"
+            - name: RABBITMQ_USER
+              value: guest
